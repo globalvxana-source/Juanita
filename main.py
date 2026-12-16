@@ -13,7 +13,7 @@ import yt_dlp
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-TOKEN = "9232576787:AAG9RwuwDVVm7mGYs5wqxaCUsV-xS8HqhtQ"
+TOKEN = "9234893293:AAH2D0btjTHGawsfVSkI2_rq1rS1-Q0b71A"
 CHANNEL_ID = "-1003855454152"
 MIXDROP_API_KEY = "7XWBFLVG92gjsKnc"
 MIXDROP_EMAIL = "mllegend249@gmail.com"
