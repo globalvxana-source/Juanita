@@ -20,7 +20,7 @@ MIXDROP_EMAIL = "mllegend249@gmail.com"
 MIXDROP_FOLDER_ID = os.getenv('MIXDROP_FOLDER_ID')
 PORT = int(os.getenv('PORT', 10000))
 
-LINKS = [ "https://bongacams.com/juanita-tay",
+LINKS = [ "",
          
 
 ]
